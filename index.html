@@ -182,7 +182,7 @@
     <figure class="flow">
       <p class="flow-hint" aria-hidden="true">Scroll sideways to see the whole chart →</p>
       <div class="flow-scroll" tabindex="0" role="group" aria-label="How it works, as a chart">
-        <svg viewBox="0 0 1190 440" role="img" aria-label="Flow: the business and its people pass KYB and KYC, and Scriply attests its wallet on Solana; an invoice is checked and minted as tokens to the business's wallet; Scriply posts a daily root committing every token's snapshot; the business pledges the tokens to a pool's program, which checks the attestation, proves the token's snapshot against the root and lends USDC; when the customer pays, the business repays and the tokens return and burn.">
+        <svg viewBox="0 0 1190 440" role="img" aria-label="Flow: the business and its people pass KYB and KYC, and Scriply attests its wallet on Solana; an invoice is checked and minted as tokens to the business's wallet; Scriply posts a daily root committing every token's snapshot; the business pledges the tokens to a pool's program, which proves the token's snapshot against the root and lends USDC; when the customer pays, the business repays and the tokens return and burn.">
           <defs>
             <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0 L10 5 L0 10 z"/></marker>
             <marker id="ahn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah-next" d="M0 0 L10 5 L0 10 z"/></marker>
@@ -227,8 +227,6 @@
           <!-- Edges: borrow and repay -->
           <path class="edge-next" d="M570 306 V380 H851" marker-end="url(#ahn)"/>
           <text class="el" x="710" y="372" text-anchor="middle">you pledge the tokens</text>
-          <path class="edge-next" d="M210 306 V420 H930 V410" marker-end="url(#ahn)"/>
-          <text class="el" x="570" y="414" text-anchor="middle">checks your wallet's attestation</text>
           <path class="edge-next" d="M825 280 H890 V350" marker-end="url(#ahn)"/>
           <text class="el" x="870" y="268" text-anchor="middle">proven at borrow</text>
           <path class="edge-next" d="M970 354 V110" marker-end="url(#ahn)"/>
@@ -300,7 +298,7 @@
       <div class="flow-step">
         <div class="step-number">2</div>
         <h3>Verify its people</h3>
-        <p>Each officer and 25%+ owner has a government ID check, and one is tied to the business by its bank or a business report.</p>
+        <p>Each officer and 25%+ owner has a government ID check, and one is tied to the business by a report on it.</p>
       </div>
       <div class="flow-step">
         <div class="step-number">3</div>
@@ -320,7 +318,7 @@
       <div class="flow-step">
         <div class="step-number">6</div>
         <h3>Borrow against them*</h3>
-        <p>Pledge your tokens to a pool. Its program checks your attestation and proves your token's snapshot against our latest root, then lends USDC.</p>
+        <p>Pledge your tokens to a pool. Its program proves your token's snapshot against our latest root, then lends USDC by its own rules.</p>
       </div>
     </div>
     <p class="footnote">*In testing on <span translate="no">Solana</span> devnet, with no real money. Not available yet.</p>
@@ -340,7 +338,7 @@
       </div>
       <div class="token-fact">
         <h3>Anchored to the business</h3>
-        <p>Approval needs one of them tied to the business by a source they don't control: the business's bank account they linked, or a provider's report on the business.</p>
+        <p>Approval needs one of them tied to the business by a source they don't control: a business-information provider's report. Linking the business's bank is coming.</p>
       </div>
       <div class="token-fact">
         <h3>The business checked by a person</h3>
@@ -394,11 +392,11 @@
         <span class="coming-soon-badge">Live on Devnet</span>
         <span class="solution-icon" aria-hidden="true">📊</span>
         <h3>Financials, published as ratios</h3>
-        <p>Publish your balance sheet and income statement from your books, and an officer certifies them. We post ratios from them on <span translate="no">Solana</span>, checked against your bank and invoices. The figures stay private.</p>
+        <p>Publish your balance sheet and income statement from your books, and an officer certifies them. We post ratios from them on <span translate="no">Solana</span>, with which checks we ran on them. The figures stay private.</p>
         <ul class="solution-features">
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Current and quick ratios, leverage, operating margin and receivables turnover</span></li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Cash agreed to your bank, receivables tied to your invoices</span></li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Needed once more than 50,000 tokens would be outstanding</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>The checks we ran, such as receivables traced to your invoices, for each pool to weigh</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Needed, from the last 120 days, once more than 50,000 tokens would be outstanding</span></li>
         </ul>
       </div>
     </div>
@@ -480,7 +478,7 @@
     </div>
 
     <h3 class="subsection-title" id="supplier-finance">Coming next: your suppliers, paid early.*</h3>
-    <p class="section-sub" style="text-align:center">List the bills you owe in a supplier pool. We review and attest each one, your suppliers claim payment early from the pool, and you repay it on the due date. Bills from <span translate="no">QuickBooks</span> are checked there before the pool pays, and nothing on-chain names your business or its vendors. <a href="/contracts#supplier-pool">The supplier pool →</a></p>
+    <p class="section-sub" style="text-align:center">List the bills you owe in a supplier pool. We review and attest each one, your suppliers claim payment early from the pool, and you repay the pool on a later date you set. Bills from <span translate="no">QuickBooks</span> are checked there before the pool pays, and nothing on-chain names your business or its vendors. <a href="/contracts#supplier-pool">The supplier pool →</a></p>
 
     <h3 class="subsection-title">And then: any business's invoices.*</h3>
     <p class="section-sub" style="text-align:center">Not just crypto businesses: invoices from any real-world business, tokenized on <span translate="no">Solana</span> and EVM chains.</p>
@@ -606,7 +604,7 @@
     <div class="section-header">
       <span class="section-eyebrow">Tokenization · The Daily Snapshot</span>
       <h2 class="section-title">The same numbers,<br />readable by any program.</h2>
-      <p class="section-sub">Every day we post one Merkle root on <span translate="no">Solana</span> that commits every token's snapshot, so a program integrates once and can read any of our tokens. <span translate="no">Scriply</span> publishes the facts; each program decides what to do with them.</p>
+      <p class="section-sub">Every day we post one Merkle root on <span translate="no">Solana</span> that commits the snapshot of every token whose books are current, so a program integrates once and can read any of our tokens. <span translate="no">Scriply</span> publishes the facts; each program decides what to do with them.</p>
       <span class="coming-soon-badge snapshot-badge">Live on Devnet</span>
     </div>
 
@@ -633,7 +631,7 @@
             <tr><td><code>weightedDaysToPay</code></td><td class="desc">Days these customers took to pay over the past year, weighted by what they owe now.</td><td class="num">38</td></tr>
             <tr><td><code>paidOnTimeShare</code></td><td class="desc">Share of what they paid that reached the bank by its due date.</td><td class="num">0.82</td></tr>
             <tr class="group"><td colspan="3">The business</td></tr>
-            <tr><td><code>currentRatio</code></td><td class="desc">From its <a href="#financials">published financials</a>; absent if it hasn't published.</td><td class="num">1.85</td></tr>
+            <tr><td><code>currentRatio</code></td><td class="desc">From its <a href="#financials">published financials</a>; <code>0</code> if it hasn't published.</td><td class="num">1.85</td></tr>
             <tr><td><code>liabilitiesToAssets</code></td><td class="desc">Leverage, from the same statements.</td><td class="num">0.42</td></tr>
           </tbody>
         </table>
@@ -651,15 +649,15 @@
 }</pre>
         </div>
         <ul class="snapshot-rules">
-          <li><strong>Every field is a whole number in the snapshot's bytes.</strong> Amounts in the token's base units, shares in basis points, a yes or no as <code>1</code> or <code>0</code>.</li>
+          <li><strong>Every field is a whole number in the snapshot's bytes.</strong> Amounts in the token's base units, shares and ratios in basis points, a yes or no as <code>1</code> or <code>0</code>.</li>
           <li><strong>Fields are only ever added at the end.</strong> None is renamed, moved or redefined, so a program written today keeps working.</li>
-          <li><strong>One root, every token.</strong> A program checks a token's snapshot, with the proof a keeper hands it, against the latest root a signer it trusts posted, so nobody can pick an older, kinder one.</li>
+          <li><strong>One root for every current token.</strong> A program checks a token's snapshot, with the proof a keeper hands it, against the latest root a signer it trusts posted, so nobody can pick an older, kinder one. A token whose books haven't been read for 5 days leaves the tree until they are.</li>
           <li><strong>It names its token, its network and its report.</strong> It can't be used for another token or network, and it carries the SHA-256 of the monthly report attested on <span translate="no">Solana</span>.</li>
           <li><strong><span translate="no">Scriply</span> is one signer among any.</strong> The layout is an open standard: another verifier can post roots for its own tokens, and each pool chooses whose roots it trusts.</li>
         </ul>
       </div>
     </div>
-    <p class="footnote">The snapshot's layout and the tree's rules are open: <a href="https://github.com/scriplylabs/scriply-programs/blob/main/docs/snapshot.md" rel="noopener" target="_blank">read the snapshot format</a>, or see <a href="/contracts#snapshot-roots">the program that holds the roots</a>.</p>
+    <p class="footnote">The layout can still change on devnet, and is frozen once the first pool on mainnet relies on a signer's key. It and the tree's rules are open: <a href="https://github.com/scriplylabs/scriply-programs/blob/main/docs/snapshot.md" rel="noopener" target="_blank">read the snapshot format</a>, or see <a href="/contracts#snapshot-roots">the program that holds the roots</a>.</p>
   </section>
 
   <!-- CTA -->
