@@ -12,7 +12,7 @@
   // the web app's measurementId).
   var MEASUREMENT_ID = 'G-YJDQQWMDJT';
 
-  var APP_LINK = /^https:\/\/(accounting|app)\.scriply\.io(\/|$)/;
+  var APP_LINK = /^https:\/\/(accounting|app|trust)\.scriply\.io(\/|$)/;
 
   // The address with only its utm_* parameters, which say the campaign.
   function campaignOnly(href) {
