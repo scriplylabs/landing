@@ -1196,3 +1196,32 @@ footer {
   .figure-value { font-size: 1.25rem; }
   .product-lockup { font-size: 1.5rem; }
 }
+
+/* Scriply Trust: each step, with what the business does and what we check */
+.trust-steps { list-style: none; max-width: 960px; margin: 0 auto; padding: 0; border-bottom: 1px solid var(--border-light); }
+.trust-step { padding: 1.75rem 0; border-top: 1px solid var(--border-light); }
+.trust-step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.1rem; }
+.trust-step-head .step-number { margin: 0; flex: 0 0 48px; }
+.trust-step-head h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.2; color: var(--text); }
+.trust-step-head .coming-soon-badge { margin: 0; }
+.trust-step-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 2rem; padding-left: calc(48px + 1.1rem); margin-top: 0.9rem; }
+.trust-step-sides-one { grid-template-columns: 1fr; }
+.trust-step-sides p { color: var(--text); font-size: 0.95rem; line-height: 1.65; }
+.trust-side { display: block; color: var(--brand-mid); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem; }
+.trust-kept { max-width: 960px; margin: 1.75rem auto 0; background: var(--brand-light); border-radius: var(--radius); padding: 1.1rem 1.4rem; font-size: 0.95rem; line-height: 1.65; }
+
+/* Scriply Trust: what a lender sees while the business shares, and never */
+.trust-sees { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 960px; margin: 0 auto; }
+.trust-sees-card { background: var(--white); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 1.75rem; }
+.trust-sees-card h3 { font-size: 1.1rem; margin-bottom: 0.75rem; color: var(--text); }
+.trust-sees-card ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.95rem; line-height: 1.55; color: var(--text); }
+.trust-sees-never { background: var(--brand-dark); border-color: var(--brand-dark); }
+.trust-sees-never h3, .trust-sees-never ul { color: #e9f1f0; }
+
+@media (max-width: 900px) {
+  .trust-sees { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .trust-step-sides { grid-template-columns: 1fr; padding-left: 0; }
+  .trust-step-head h3 { font-size: 1.35rem; }
+}
