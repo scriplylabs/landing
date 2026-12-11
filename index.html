@@ -161,7 +161,7 @@
     // The home page's sections moved to the Tokenization page; links to
     // them still land there.
     (function () {
-      var moved = { '#solutions': '/books#accounting', '#roadmap': '/books#accounting' };
+      var moved = { '#solutions': '/accounting', '#roadmap': '/accounting' };
       ['verticals', 'demos', 'how', 'kyb', 'attestation', 'financials', 'books', 'tokenization', 'report', 'report-example', 'snapshot'].forEach(function (id) { moved['#' + id] = '/tokenization#' + id; });
       if (moved[location.hash]) location.replace(moved[location.hash]);
     })();
