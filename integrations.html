@@ -3,19 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Scriply — Your Books, Connected</title>
-  <meta name="description" content="Your books are where your invoice tokens come from. Connect QuickBooks and your wallets are booked there too, or keep your books in Scriply. Pay bills in USDC from a wallet only you control.">
+  <title>Scriply Integrations — QuickBooks and Solana</title>
+  <meta name="description" content="Scriply works with QuickBooks Online and Solana: your books stay where they are, and what we verify and report is posted on-chain for anyone to check.">
   <meta name="theme-color" content="#013e3f">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.scriply.io/books">
+  <meta property="og:url" content="https://www.scriply.io/integrations">
   <meta property="og:site_name" content="Scriply">
-  <meta property="og:title" content="Scriply — Your books, connected">
-  <meta property="og:description" content="Connect QuickBooks and your wallets are booked there too, or keep your books in Scriply. Pay bills in USDC from a wallet only you control.">
-  <link rel="canonical" href="https://www.scriply.io/books">
+  <meta property="og:title" content="Scriply Integrations — QuickBooks and Solana">
+  <meta property="og:description" content="Scriply works with QuickBooks Online and Solana: your books stay where they are, and what we verify and report is posted on-chain for anyone to check.">
+  <link rel="canonical" href="https://www.scriply.io/integrations">
   <meta property="og:image" content="https://www.scriply.io/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Scriply: the trust layer for invoice tokenization">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.scriply.io/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,18 +36,14 @@
     <linearGradient id="sol-grad" x1="0" y1="1" x2="1" y2="0">
       <stop offset="0" stop-color="#9945FF"/><stop offset="1" stop-color="#14F195"/>
     </linearGradient>
-    <!-- Stand-in marks for each chain, until we have their logo files -->
+    <!-- Stand-in marks for each integration, until we have their logo files -->
+    <symbol id="mark-books" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="20" fill="#013e3f"/>
+      <path d="M12 12h16v16H12z M12 17h16 M12 22h16 M18 12v16" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
     <symbol id="mark-solana" viewBox="0 0 40 40">
       <circle cx="20" cy="20" r="20" fill="#0f0f14"/>
       <path d="M13 12.5h16l-3 3H10z M10 18.5h16l3 3H13z M13 24.5h16l-3 3H10z" fill="url(#sol-grad)"/>
-    </symbol>
-    <symbol id="mark-base" viewBox="0 0 40 40">
-      <rect width="40" height="40" rx="9" fill="#0052FF"/>
-      <rect x="11" y="11" width="18" height="18" rx="2" fill="#ffffff"/>
-    </symbol>
-    <symbol id="mark-zcash" viewBox="0 0 40 40">
-      <circle cx="20" cy="20" r="20" fill="#F4B728"/>
-      <path d="M18.6 8h2.8v3.5H27v3.2L17.6 25.6H27v3h-5.6V32h-2.8v-3.4H13v-3.1l9.5-10.9H13v-3.1h5.6z" fill="#1a1a1a"/>
     </symbol>
   </svg>
 
@@ -56,8 +51,8 @@
 
   <!-- LAUNCH BANNER -->
   <div class="launch-banner">
-    <strong>Pre-launch.</strong> <strong>Getting your business verified is free,</strong> and so are wallets and digital asset payments.
-    <a href="https://app.scriply.io">Try It For Free →</a>
+    <strong>Pre-launch.</strong> <strong>Getting your business verified is free.</strong>
+    <a href="https://trust.scriply.io">Get Verified →</a>
   </div>
 
   <!-- NAV -->
@@ -67,263 +62,72 @@
       <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
     <ul id="nav-links">
-      <li><a href="/trust">Trust Layer</a></li>
-      <li><a href="/tokenization#tokenization">Tokenization</a></li>
-      <li><a href="#subledger"><span translate="no">QuickBooks</span></a></li>
-      <li><a href="#accounting">Books in <span translate="no">Scriply</span></a></li>
-      <li><a href="#payments">Payments</a></li>
-      <li><a href="#blockchains">Blockchains</a></li>
-      <li><a href="https://app.scriply.io">Sign In</a></li>
-      <li><a href="https://app.scriply.io" class="nav-cta">Try It For Free</a></li>
+      <li><a href="/accounting">Accounting</a></li>
+      <li><a href="/trust">Trust</a></li>
+      <li><a href="/tokenization">Tokenization</a></li>
+      <li><a href="https://trust.scriply.io">Sign In</a></li>
+      <li><a href="https://trust.scriply.io" class="nav-cta">Get Verified</a></li>
     </ul>
   </nav>
 
   <main id="main">
   <!-- HERO -->
-  <section class="hero">
-    <div class="hero-eyebrow">Accounting · Free for Freelancers and Small Teams</div>
-    <h1>Your books,<br /><em>connected</em>.</h1>
-    <p>Your books are where your invoices, and your tokens, come from. Connect <span translate="no">QuickBooks</span> and your wallets are booked there too, or keep your books in <span translate="no">Scriply</span> if you're just starting.</p>
-    <div class="hero-actions">
-      <a href="https://app.scriply.io" class="btn-primary">Connect <span translate="no">QuickBooks</span></a>
-      <div class="hero-actions-secondary">
-        <a href="#accounting" class="btn-secondary">Keep Your Books in <span translate="no">Scriply</span></a>
-        <a href="https://app.scriply.io/try" class="btn-secondary">Explore the Sandbox</a>
-      </div>
-    </div>
-    <div class="works-with">Works with <span class="system" translate="no">QuickBooks Online</span><span class="system soon"><span translate="no">Xero</span> · coming soon</span></div>
-    <div class="ledger" role="figure" aria-label="Example: a wallet payment recorded in QuickBooks and applied to its invoice">
-      <div class="ledger-row">
-        <span class="ledger-step">Wallet</span>
-        <div><strong>Received 1,250.00 <span translate="no">USDC</span></strong> from Acme Corp<div class="ledger-meta">Solana · 7xKX…9fQ2 · Oct 21, 2026</div></div>
-      </div>
-      <div class="ledger-row">
-        <span class="ledger-step">Classify</span>
-        <div>Payment on invoice <strong>INV-1042</strong> from Acme Corp</div>
-      </div>
-      <div class="ledger-row">
-        <span class="ledger-step">Recorded</span>
-        <div><span translate="no">QuickBooks</span> payment received, applied to INV-1042
-          <div class="ledger-balances">
-            <span class="head" translate="no">QuickBooks</span><span class="head num">Before</span><span class="head num">After</span>
-            <span>Deposited to USDC Wallet</span><span class="num">0.00</span><span class="num">1,250.00</span>
-            <span>INV-1042 open balance</span><span class="num">1,250.00</span><span class="num">0.00 · Paid</span>
-          </div>
-        </div>
-      </div>
-      <span class="ledger-example">Example</span>
-    </div>
+  <section class="hero hero-short">
+    <div class="hero-eyebrow">Integrations</div>
+    <h1>Works with the books<br /><em>you already keep.</em></h1>
+    <p>Your books stay in <span translate="no">QuickBooks</span>, and what we verify and report goes on <span translate="no">Solana</span>, where anyone can check it.</p>
   </section>
 
-  <!-- SUBLEDGER -->
-  <section class="solutions" id="subledger">
-    <div class="section-header">
-      <span class="section-eyebrow">Already on <span translate="no">QuickBooks</span></span>
-      <h2 class="section-title">Your wallets, in the books<br />you already keep.</h2>
-      <p class="section-sub">Your books stay in <span translate="no">QuickBooks</span>. <span translate="no">Scriply</span> keeps the detail of every wallet transaction and records each one there once you've classified it.</p>
-    </div>
+  <!-- INTEGRATIONS -->
+  <section class="solutions" id="integrations" aria-label="Integrations">
     <div class="solutions-grid solutions-grid-two">
-      <div class="solution-card">
-        <span class="solution-icon" aria-hidden="true">🔗</span>
-        <h3>Your wallets, synced</h3>
-        <p>Connect your business's <span translate="no">Solana</span> wallets, and every transaction comes into <span translate="no">Scriply</span> with balances that match the chain.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Wallets you already use, or one made in <span translate="no">Scriply</span></li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Each wallet its own account in your books</li>
-        </ul>
-      </div>
-      <div class="solution-card">
-        <span class="solution-icon" aria-hidden="true">🗂️</span>
-        <h3>Classified against your chart of accounts</h3>
-        <p>Your accounts, customers, vendors, invoices and bills come in from <span translate="no">QuickBooks</span>, so you classify each transaction against what's already there.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Several receivable and payable accounts, as you have them</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Classify once; change it later if you need to</li>
-        </ul>
-      </div>
-      <div class="solution-card">
-        <span class="solution-icon" aria-hidden="true">✅</span>
-        <h3>Recorded the way your accountant would</h3>
-        <p>A customer's payment is recorded as a payment received into the wallet's account and applied to its invoice. A vendor payment is a bill payment applied to its bill. Both close out properly in <span translate="no">QuickBooks</span>.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Invoices and bills show as paid, not just a lower balance</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Aging and customer statements stay right</li>
-        </ul>
-      </div>
-      <div class="solution-card">
-        <span class="coming-soon-badge">Coming Soon</span>
-        <span class="solution-icon" aria-hidden="true">📈</span>
-        <h3>Gains and losses</h3>
-        <p>Realized gains and losses on what your business holds in crypto, worked out per wallet.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> First in, first out, for each wallet</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Cost basis tracked per wallet, as the IRS requires</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- TOKENIZATION, IN SHORT -->
-  <section class="token-band" aria-labelledby="token-band-title">
-    <div class="token-band-inner">
-      <div>
-        <h2 id="token-band-title">Turn invoices into tokens.</h2>
-        <p>Once your books are connected and your business passes KYB, tokenize the invoices you choose: tokens minted to your wallet, burned as they're paid, with a public report on every token.</p>
-      </div>
-      <a href="/tokenization#tokenization" class="btn-white">How tokenization works →</a>
-    </div>
-  </section>
-
-  <!-- BOOKS IN SCRIPLY -->
-  <section class="solutions" id="accounting">
-    <div class="section-header">
-      <span class="section-eyebrow">No Accounting System Yet?</span>
-      <h2 class="section-title">Keep your books<br />in <span translate="no">Scriply</span>.</h2>
-      <p class="section-sub"><span translate="no">Scriply</span> Accounting is our accounting software for small businesses: free to start, with the paperwork filled in for you. Books kept there can be tokenized the same way.</p>
-    </div>
-    <p class="section-link"><a href="/accounting" class="btn-primary">See <span translate="no">Scriply</span> Accounting</a></p>
-    <p class="footnote">The Free plan: 60 invoices and 60 bills a month, 50 customers, 50 vendors, 30 accounts, 2 users, 5,000 synced wallet transactions in all, invoices tokenized for up to 3 customers, and supplier finance for up to 3 vendors. Premium, for growing businesses, is $49 a month: no limit on invoices, bills, customers, vendors or accounts, 8 users, 15 tokenized customers, 15 supplier finance vendors, and $1 per 1,000 synced transactions a month past the first 5,000. Getting your business verified is free on either plan; each customer or vendor gets a business report we pay for, which is why plans count them. <a href="https://app.scriply.io/try">Try it out in the sandbox →</a></p>
-  </section>
-
-  <!-- DEMOS -->
-  <section class="demos" id="demos">
-    <div class="section-header">
-      <span class="section-eyebrow">Demos</span>
-      <h2 class="section-title">Your books,<br />from your phone.</h2>
-      <p class="section-sub">Short walkthroughs of the product, recorded in the app.</p>
-    </div>
-    <div class="demos-grid">
-      <figure class="demo-card">
-        <iframe src="https://www.youtube.com/embed/tl_y_i4UKSY" title="Vendors and bills on mobile demo" loading="lazy" allowfullscreen></iframe>
-        <figcaption>
-          <h3>Vendors and bills on mobile</h3>
-          <p>Working with vendors and their bills from your phone.</p>
-        </figcaption>
-      </figure>
-      <figure class="demo-card">
-        <iframe src="https://www.youtube.com/embed/xU7zN93-OXM" title="Customers and invoices on mobile demo" loading="lazy" allowfullscreen></iframe>
-        <figcaption>
-          <h3>Customers and invoices on mobile</h3>
-          <p>Working with customers and their invoices from your phone.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- PAYMENTS -->
-  <section class="how-it-works" id="payments">
-    <div class="section-header">
-      <span class="section-eyebrow">Payments</span>
-      <h2 class="section-title">Pay your bills<br />in <span translate="no">USDC</span>.</h2>
-      <p class="section-sub">Whether your bills come in from <span translate="no">QuickBooks</span> or are kept in <span translate="no">Scriply</span>, pay them from your wallet, and each payment is held against its bill so nothing is paid twice.</p>
-    </div>
-    <div class="solutions-grid solutions-grid-two">
-      <div class="solution-card">
-        <span class="solution-icon" aria-hidden="true">💵</span>
-        <h3>Pay bills in <span translate="no">USDC</span></h3>
-        <p>Pay vendors from your business's <span translate="no">Solana</span> wallet, several bills in one transaction, with each payment recorded against its bills.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> <span translate="no">USDC</span> at 1:1 for US dollar bills</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Partial payments, and pay many bills at once</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Vendor addresses verified by signature or penny test before use</li>
-        </ul>
-      </div>
-      <div class="solution-card">
-        <span class="solution-icon" aria-hidden="true">🔐</span>
-        <h3>A wallet you control</h3>
-        <p>Create a <span translate="no">Solana</span> wallet with your phone number, or connect Phantom, Solflare or another you already use. <span translate="no">Scriply</span> never sees its keys and can't move its funds.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Protected by a backup email and a second factor</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Add funds with a card or bank transfer</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Send <span translate="no">USDC</span> or SOL</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOCKCHAINS -->
-  <section class="solutions band-cream" id="blockchains">
-    <div class="section-header">
-      <span class="section-eyebrow">Blockchains</span>
-      <h2 class="section-title">The chains <span translate="no">Scriply</span> works on.</h2>
-      <p class="section-sub"><span translate="no">USDC</span> payments, wallets and invoice tokens run on <span translate="no">Solana</span> today. <span translate="no">Base</span> and <span translate="no">Zcash</span> are next.</p>
-    </div>
-    <div class="chains-grid">
-      <div class="solution-card is-supported">
+      <div class="solution-card is-supported" id="quickbooks">
         <div class="chain-card-top">
-          <svg class="chain-mark" aria-hidden="true"><use href="#mark-solana"/></svg>
+          <svg class="chain-mark" aria-hidden="true"><use href="#mark-books"/></svg>
           <span class="supported-badge">Supported</span>
         </div>
+        <h3><span translate="no">QuickBooks Online</span></h3>
+        <p>Your books stay in <span translate="no">QuickBooks Online</span>. <span translate="no">Scriply</span> syncs them, so we see each invoice and its payment as they happen, and what we report comes from your books, not a form.</p>
+        <ul class="solution-features">
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Invoices, bills, customers, vendors and accounts synced</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Each invoice and its payment, seen as they happen</span></li>
+        </ul>
+        <a href="/trust#books" class="prop-link">How <span translate="no">Scriply</span> Trust uses your books →</a>
+      </div>
+      <div class="solution-card is-supported" id="solana">
+        <div class="chain-card-top">
+          <svg class="chain-mark" aria-hidden="true"><use href="#mark-solana"/></svg>
+          <span class="coming-soon-badge">Live on Devnet</span>
+        </div>
         <h3 translate="no">Solana</h3>
-        <p>Where <span translate="no">Scriply</span> moves money today: fast, low-fee <span translate="no">USDC</span> payments for invoices and bills.</p>
+        <p>Where <span translate="no">Scriply</span> posts what it verifies and reports, so anyone can check it on-chain without asking us.</p>
         <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Pay bills and get paid in <span translate="no">USDC</span></li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Your business's own wallet</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Invoice tokens, in testing on devnet</li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Your wallet attested through the <span translate="no">Solana</span> Attestation Service</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Your financial ratios and the checks we ran, posted on-chain</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>Invoice tokens, minted and burned, with a public report on each</span></li>
         </ul>
-      </div>
-      <div class="solution-card">
-        <div class="chain-card-top">
-          <svg class="chain-mark" aria-hidden="true"><use href="#mark-base"/></svg>
-          <span class="coming-soon-badge">Planned</span>
-        </div>
-        <h3 translate="no">Base</h3>
-        <p><span translate="no">USDC</span> payments on <span translate="no">Base</span>, an <span translate="no">Ethereum</span> network, for customers and vendors who already hold funds there.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Pay and get paid in <span translate="no">USDC</span> on <span translate="no">Base</span></li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> <span translate="no">Base</span> wallets alongside <span translate="no">Solana</span> ones</li>
-        </ul>
-      </div>
-      <div class="solution-card">
-        <div class="chain-card-top">
-          <svg class="chain-mark" aria-hidden="true"><use href="#mark-zcash"/></svg>
-          <span class="coming-soon-badge">Planned</span>
-        </div>
-        <h3 translate="no">Zcash</h3>
-        <p>Private payments: shielded transfers keep who paid whom, and how much, off the public record.</p>
-        <ul class="solution-features">
-          <li><span class="check-icon" aria-hidden="true">✓</span> Shielded payments between businesses</li>
-          <li><span class="check-icon" aria-hidden="true">✓</span> Booked in your ledger like any other</li>
-        </ul>
+        <a href="/tokenization#attestation" class="prop-link">How attestation works →</a>
       </div>
     </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-section">
-    <h2>Connect your books.<br />Your tokens follow.</h2>
-    <p>Connect <span translate="no">QuickBooks</span> or start your books in <span translate="no">Scriply</span>, then get your business verified, so your invoices are ready to tokenize. Free for freelancers and small teams — no credit card needed.</p>
-    <div class="cta-actions">
-      <a href="https://app.scriply.io" class="btn-white">Try It For Free →</a>
-      <a href="https://app.scriply.io/try" class="btn-white">Explore the Sandbox →</a>
-    </div>
+    <p class="footnote">On <span translate="no">Solana</span>, all of this is in testing on devnet, with no real money.</p>
   </section>
   </main>
-
-  <!-- DISCLAIMER -->
-  <div class="disclaimer">
-    <p>
-      <strong>Disclaimer.</strong> <span translate="no">Scriply</span> is in pre-launch: features may be incomplete, may change or be removed without notice, and the service may be interrupted. <span translate="no">Scriply</span>'s Free plan is free for freelancers and small teams: up to 60 invoices and 60 bills a month, 50 customers, 50 vendors, 30 accounts, 2 users, 5,000 synced transactions in all, invoices tokenized for up to 3 customers, and supplier finance for up to 3 vendors. Premium is $49 a month, plus $1 per 1,000 synced transactions a month past the first 5,000. Verifying your business and its people, digital asset payments and wallets are free on every plan; you pay only the <span translate="no">Solana</span> network fee on the payments you send. Tokenization and supplier finance aren't charged per use, but we pay for a business report on each customer you tokenize for and each vendor you offer bills from, so each plan sets how many. <span translate="no">Scriply</span> does not guarantee the completeness, accuracy, or reliability of any financial data, transaction records, or AI-generated outputs. All information provided through the platform is for informational purposes only and should not be relied upon as a substitute for professional accounting, legal, or financial advice. Receivables tokens represent invoices as described in the tokenization terms; <span translate="no">Scriply</span> does not represent that any invoice will be paid or the credit quality of any receivable. Use of <span translate="no">Scriply</span> is at your own discretion and risk.
-    </p>
-  </div>
 
   <!-- FOOTER -->
   <footer>
     <div class="footer-grid">
       <div class="footer-brand">
         <span class="brand-lockup footer-logo" translate="no"><svg width="30" height="30" aria-hidden="true"><use href="#coin"/></svg><span translate="no">Scriply</span></span>
-        <p>The trust layer for invoice tokenization: a verified business, connected books and a public report on every token.</p>
+        <p>Accounting for small businesses, a trust layer for the lenders who ask, and invoice tokenization.</p>
       </div>
       <div class="footer-col">
-        <h2>Features</h2>
+        <h2>Products</h2>
         <ul>
-          <li><a href="/trust">Trust Layer</a></li>
-          <li><a href="/tokenization#attestation">Wallet Attestation</a></li>
-          <li><a href="/books">Accounting</a></li>
-          <li><a href="/books#payments"><span translate="no">USDC</span> Bill Pay</a></li>
-          <li><a href="/tokenization#tokenization">Invoice Tokenization</a></li>
-          <li><a href="/tokenization#report">Token Report</a></li>
-          <li><a href="/contracts">Contracts</a></li>
+          <li><a href="/accounting"><span translate="no">Scriply</span> Accounting</a></li>
+          <li><a href="/trust"><span translate="no">Scriply</span> Trust</a></li>
+          <li><a href="/tokenization"><span translate="no">Scriply</span> Tokenization</a></li>
+          <li><a href="/contracts">Smart Contracts</a></li>
+          <li><a href="/integrations">Integrations</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -334,15 +138,7 @@
           <li><a href="https://t.me/scriplyio" rel="me noopener" target="_blank"><span translate="no">Telegram</span></a></li>
           <li><a href="https://www.facebook.com/scriplyio" rel="me noopener" target="_blank"><span translate="no">Facebook</span></a></li>
           <li><a href="https://www.linkedin.com/company/scriplylabs" rel="me noopener" target="_blank"><span translate="no">LinkedIn</span></a></li>
-          <li><a href="https://www.crunchbase.com/organization/scriplylabs" rel="me noopener" target="_blank"><span translate="no">Crunchbase</span></a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h2>Members</h2>
-        <ul>
-          <li><a href="https://app.scriply.io">Sign In</a></li>
-          <li><a href="https://app.scriply.io">Try It For Free</a></li>
-          <li><a href="https://app.scriply.io/try">Explore the Sandbox</a></li>
+          <li><a href="https://www.crunchbase.com/organization/scriply" rel="me noopener" target="_blank"><span translate="no">Crunchbase</span></a></li>
         </ul>
       </div>
     </div>

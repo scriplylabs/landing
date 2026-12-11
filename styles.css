@@ -1150,7 +1150,7 @@ footer {
   color: var(--text);
   margin-bottom: 1.25rem;
 }
-.product-card .btn-primary { margin-top: 1.75rem; }
+.product-card .btn-primary { margin-top: 1.75rem; align-self: center; text-align: center; }
 .products-note {
   max-width: 640px;
   margin: 2.5rem auto 0;
