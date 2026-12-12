@@ -183,6 +183,13 @@ nav ul a:hover { color: var(--brand); }
   gap: 1rem;
 }
 
+/* A hero with one secondary button puts it beside the primary one */
+.hero-actions-row {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 /* The secondary buttons, side by side under Get Started Free */
 .hero-actions-secondary {
   display: flex;
