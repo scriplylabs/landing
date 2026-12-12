@@ -183,6 +183,13 @@ nav ul a:hover { color: var(--brand); }
   gap: 1rem;
 }
 
+/* A hero with one secondary button puts it beside the primary one */
+.hero-actions-row {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 /* The secondary buttons, side by side under Get Started Free */
 .hero-actions-secondary {
   display: flex;
@@ -375,7 +382,8 @@ nav ul a:hover { color: var(--brand); }
   line-height: 1.65;
 }
 
-.coming-soon-badge {
+/* A tag on a card or step: Coming Soon, or the plan it needs */
+.coming-soon-badge, .plan-badge {
   display: inline-block;
   background: var(--brand-light);
   color: var(--brand-mid);
@@ -1203,7 +1211,7 @@ footer {
 .trust-step-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.1rem; }
 .trust-step-head .step-number { margin: 0; flex: 0 0 48px; }
 .trust-step-head h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.2; color: var(--text); }
-.trust-step-head .coming-soon-badge { margin: 0; }
+.trust-step-head .plan-badge { margin: 0; }
 .trust-step-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 2rem; padding-left: calc(48px + 1.1rem); margin-top: 0.9rem; }
 .trust-step-sides-one { grid-template-columns: 1fr; }
 .trust-step-sides p { color: var(--text); font-size: 0.95rem; line-height: 1.65; }
