@@ -160,8 +160,12 @@
     banner.setAttribute('role', 'region');
     banner.setAttribute('aria-label', 'Cookie consent');
     banner.innerHTML =
-      '<p>We use Google Analytics cookies to see which pages and campaigns ' +
-      'bring visitors, and nothing else. Is that okay? ' +
+      // One answer counts on every Scriply site, so this is the web app's
+      // banner text word for word, covering what every site sends: change
+      // both together.
+      '<p>We use Google Analytics cookies on Scriply\'s sites to see how ' +
+      'visitors find us and which steps they take, linked to your account ' +
+      'once you sign in, and nothing else. Is that okay? ' +
       '<a href="' + PRIVACY_POLICY + '">Privacy Policy</a></p>' +
       '<div class="cookie-banner-actions">' +
       '<button type="button" data-consent="denied">Decline</button>' +
