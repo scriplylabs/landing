@@ -169,9 +169,14 @@
     else if (banner) banner.remove();
   }
 
+  // Store the answer and act on it. The answer this page applied is what the
+  // cookie now holds: where cookies are blocked nothing was stored, and the
+  // watch, reading none, then leaves the page as the visitor answered it
+  // rather than asking again every second.
   function recordAnswer(value) {
     storeConsent(value);
     applyConsent(value);
+    appliedConsent = storedConsent();
   }
 
   // Read the answer again, and act on it if another tab changed it.
