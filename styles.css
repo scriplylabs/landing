@@ -79,7 +79,7 @@ nav {
   border-bottom: 1px solid var(--border-light);
 }
 
-/* The brand lockup, as scriply-ui's BrandLockup: the coin beside "Scriply" in Newsreader */
+/* The brand lockup, as the web app's brand lockup: the coin beside "Scriply" in Newsreader */
 .brand-lockup {
   display: inline-flex;
   align-items: center;
