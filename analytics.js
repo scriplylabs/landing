@@ -8,7 +8,9 @@
 // then, and after a decline, nothing is sent to Google and no GA cookie is
 // set. The answer is kept in the scriply_analytics_consent cookie on
 // .scriply.io, so one answer counts on every Scriply site (the web app reads
-// the same cookie), and "Cookie settings" in the footer asks again.
+// the same cookie), and "Cookie settings" in the footer asks again. An
+// answer given in another tab, here or on another Scriply site, takes effect
+// in this one within a second.
 //
 // Nothing personal is sent: page_location keeps only the utm_* parameters,
 // Google signals and ad personalization are off, and the one event, a click
@@ -23,6 +25,11 @@
   // again.
   var CONSENT_COOKIE = 'scriply_analytics_consent';
   var CONSENT_MAX_AGE = 180 * 24 * 60 * 60;
+
+  // How often the page reads the answer again, so one given in another tab
+  // takes effect here: tabs on different hosts share nothing else to hear it
+  // through. A hidden tab's timers are slowed, so it also reads it when shown.
+  var CONSENT_WATCH_INTERVAL_MS = 1000;
 
   var PRIVACY_POLICY = 'https://app.scriply.io/terms/privacy-policy';
 
@@ -139,15 +146,38 @@
     });
   }
 
-  function decline() {
-    storeConsent('denied');
-    if (analyticsLoaded) gtag('consent', 'update', { analytics_storage: 'denied' });
-    deleteAnalyticsCookies();
+  // The answer this page last acted on, to tell when another tab changed it.
+  var appliedConsent = storedConsent();
+
+  // Act on the visitor's answer, given here or in another tab. 'granted'
+  // starts GA. 'denied', or no answer (the cookie expired or was cleared),
+  // stops it: GA's own switch, since storage denied alone still lets gtag
+  // send cookieless pings, and its cookies deleted. An answer closes the
+  // banner; none asks again.
+  function applyConsent(answer) {
+    appliedConsent = answer;
+    if (answer === 'granted') {
+      window['ga-disable-' + MEASUREMENT_ID] = false;
+      loadAnalytics();
+    } else {
+      window['ga-disable-' + MEASUREMENT_ID] = true;
+      if (analyticsLoaded) gtag('consent', 'update', { analytics_storage: 'denied' });
+      deleteAnalyticsCookies();
+    }
+    var banner = document.getElementById('cookie-banner');
+    if (answer === null) showBanner();
+    else if (banner) banner.remove();
   }
 
-  function accept() {
-    storeConsent('granted');
-    loadAnalytics();
+  function recordAnswer(value) {
+    storeConsent(value);
+    applyConsent(value);
+  }
+
+  // Read the answer again, and act on it if another tab changed it.
+  function checkConsent() {
+    var current = storedConsent();
+    if (current !== appliedConsent) applyConsent(current);
   }
 
   // The banner asking whether GA may run. Accept and Decline are the same
@@ -174,9 +204,7 @@
     banner.addEventListener('click', function (event) {
       var button = event.target.closest('button[data-consent]');
       if (!button) return;
-      if (button.getAttribute('data-consent') === 'granted') accept();
-      else decline();
-      banner.remove();
+      recordAnswer(button.getAttribute('data-consent') === 'granted' ? 'granted' : 'denied');
     });
     document.body.appendChild(banner);
   }
@@ -185,6 +213,10 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     if (storedConsent() === null) showBanner();
+
+    setInterval(checkConsent, CONSENT_WATCH_INTERVAL_MS);
+    document.addEventListener('visibilitychange', checkConsent);
+    window.addEventListener('focus', checkConsent);
 
     // "Cookie settings" beside the Privacy Policy in the footer, so a visitor
     // can change their answer at any time.
