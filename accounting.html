@@ -96,6 +96,7 @@
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Reads purchase orders, timesheets, quotes and received bills</span></li>
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>PDFs, Word files and photos, several at once</span></li>
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Invoice numbers given in sequence when you save</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span>AI drafts, you approve: a draft counts in your books only once you say so</span></li>
         </ul>
       </div>
       <div class="solution-card">
@@ -111,7 +112,7 @@
       <div class="solution-card">
         <span class="solution-icon" aria-hidden="true">📚</span>
         <h3>Books kept for you</h3>
-        <p>Every invoice and bill lands in your books as you save it, so they are ready when you or your accountant look.</p>
+        <p>Every invoice and bill lands in your books once you finalize it, so they are ready when you or your accountant look.</p>
         <ul class="solution-features">
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Customers, vendors and accounts in one place</span></li>
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Chart of accounts and a general ledger</span></li>
@@ -129,6 +130,32 @@
         </ul>
       </div>
     </div>
+  </section>
+
+  <!-- DOUBLE ENTRY -->
+  <section class="solutions" id="double-entry">
+    <div class="section-header">
+      <span class="section-eyebrow">Double Entry</span>
+      <h2 class="section-title">Real books,<br />underneath.</h2>
+      <p class="section-sub">You finalize an invoice; <span translate="no">Scriply</span> books both sides of it. Debits equal credits on every entry, so your accountant gets books they know how to read.</p>
+    </div>
+    <div class="ledger" role="figure" aria-label="Example: the debits and credits of an invoice and its payment">
+      <div class="ledger-row"><span class="ledger-step">Invoiced</span><div>Invoice INV-0042
+        <div class="ledger-balances">
+          <span class="head">Account</span><span class="head num">Debit</span><span class="head num">Credit</span>
+          <span>Accounts receivable</span><span class="num">1,080.00</span><span class="num"></span>
+          <span>Sales</span><span class="num"></span><span class="num">1,000.00</span>
+          <span>Sales tax payable</span><span class="num"></span><span class="num">80.00</span>
+        </div></div></div>
+      <div class="ledger-row"><span class="ledger-step">Paid</span><div>Payment for INV-0042
+        <div class="ledger-balances">
+          <span class="head">Account</span><span class="head num">Debit</span><span class="head num">Credit</span>
+          <span>Checking</span><span class="num">1,080.00</span><span class="num"></span>
+          <span>Accounts receivable</span><span class="num"></span><span class="num">1,080.00</span>
+        </div></div></div>
+      <span class="ledger-example">Example</span>
+    </div>
+    <p class="footnote">Open any account to see its ledger, with debits, credits and a running balance. Close a period, and nothing dated in it changes on the books unless you reopen it.</p>
   </section>
 
   <!-- INSIGHTS -->
@@ -199,10 +226,11 @@
         <span class="coming-soon-badge">Coming Soon</span>
         <span class="solution-icon" aria-hidden="true">🔗</span>
         <h3>Bank connections</h3>
-        <p>Link your business bank accounts, so their transactions come into your books every day.</p>
+        <p>Link your business bank accounts through <span translate="no">Plaid</span>, so their transactions come into your books every day.</p>
         <ul class="solution-features">
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Synced once a day</span></li>
           <li><span class="check-icon" aria-hidden="true">✓</span> <span>Matched against your invoices and bills</span></li>
+          <li><span class="check-icon" aria-hidden="true">✓</span> <span><span translate="no">Scriply</span> never receives your bank password</span></li>
         </ul>
       </div>
       <div class="solution-card">
@@ -246,8 +274,10 @@
         <h2>Product</h2>
         <ul>
           <li><a href="#features">Features</a></li>
+          <li><a href="#double-entry">Double Entry</a></li>
           <li><a href="#insights">Insights</a></li>
           <li><a href="#audit-trail">Audit Trail</a></li>
+          <li><a href="/security">Security</a></li>
           <li><a href="/pricing">Pricing</a></li>
         </ul>
       </div>
