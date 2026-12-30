@@ -276,12 +276,6 @@ nav ul a:hover { color: var(--brand); }
 }
 .solution-card:hover { border-color: var(--brand); }
 
-.solution-icon {
-  font-size: 2rem;
-  margin-bottom: 1.25rem;
-  display: block;
-}
-
 .solution-card h3 {
   font-family: var(--serif);
   font-size: 1.2rem;
