@@ -172,6 +172,7 @@ nav ul a:hover { color: var(--brand); }
   max-width: 500px;
   margin: 0 auto 2.5rem;
   line-height: 1.75;
+  text-wrap: pretty;
 }
 
 .hero-actions {
@@ -1001,8 +1002,6 @@ footer {
   color: #fff;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.3rem 0.7rem;
   border-radius: 999px;
 }
@@ -1062,7 +1061,7 @@ footer {
 .section-eyebrow code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; text-transform: none; letter-spacing: 0; font-size: 0.875rem; }
 
 /* Links inside running copy */
-.hero p a, .footnote a, .section-sub a, .disclaimer a, .flow-step p a { color: var(--brand-mid); font-weight: 600; }
+.hero p a, .footnote a, .section-sub a, .disclaimer a, .flow-step p a, .trust-step-sides a { color: var(--brand-mid); font-weight: 600; }
 
 /* Shown only where there's room for it */
 .flow-hint { display: none; text-align: right; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.5rem; }
