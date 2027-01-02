@@ -1280,7 +1280,7 @@ footer {
 .article h1 { font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 400; letter-spacing: -0.5px; line-height: 1.12; text-wrap: balance; margin-bottom: 1rem; }
 .article h2 { font-family: var(--serif); font-size: 1.6rem; font-weight: 400; line-height: 1.2; margin: 3rem 0 0.75rem; }
 .article p, .article li { color: var(--text-mid); font-size: 1.1rem; line-height: 1.7; }
-.article p + p { margin-top: 1rem; }
+.article p + p, .article ul + p { margin-top: 1rem; }
 .article ul { padding-left: 1.25rem; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.75rem; }
 .article strong { color: var(--text); }
 .article p a, .article li a { color: var(--brand-mid); font-weight: 600; }
