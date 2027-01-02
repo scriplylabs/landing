@@ -507,14 +507,11 @@
     "topCustomerShare": "0.22",
     "topFiveShare": "0.71",
     "concentrationIndex": "0.14",
-    "acceptedShare": "0.64",
-    "verifiedAcceptedShare": "0.41",
-    "disputedShare": "0.03",
     "daysToBurn": "41.6",
     "burnedTokenizations": 31,
     "historyDays": 212,
     "settledTokenizations": 37,
-    "flags": ["customer-disputed-invoices"]
+    "flags": []
   }
 }</pre>
         <button type="button" class="payload-toggle" aria-expanded="false" aria-controls="report-example" hidden>Show the full example</button>
@@ -535,7 +532,7 @@
         </div>
         <div>
           <dt>risk</dt>
-          <dd>Customer concentration, how much customers have confirmed or disputed, time to burn, and flags. We set no thresholds: you judge.</dd>
+          <dd>Customer concentration, time to burn, and flags. We set no thresholds: you judge.</dd>
         </div>
         <div>
           <dt>assurance</dt>
@@ -579,7 +576,7 @@
             <tr><td><code>agingOver90</code></td><td class="desc">More than 90 days past due.</td><td class="num">0</td></tr>
             <tr class="group"><td colspan="3">Risk</td></tr>
             <tr><td><code>concentrationIndex</code></td><td class="desc">How concentrated customers are, near 0 (spread out) to 1 (one customer).</td><td class="num">0.14</td></tr>
-            <tr><td><code>disputedShare</code></td><td class="desc">Share of what's owed on invoices the customer disputes.</td><td class="num">0.03</td></tr>
+            <tr><td><code>disputedShare</code></td><td class="desc">Planned: share of what's owed on invoices the customer disputes. Not measured yet, so always <code>0</code> for now.</td><td class="num">0</td></tr>
             <tr class="group"><td colspan="3">Payment history</td></tr>
             <tr><td><code>weightedDaysToPay</code></td><td class="desc">Days these customers took to pay over the past year, weighted by what they owe now.</td><td class="num">38</td></tr>
             <tr><td><code>paidOnTimeShare</code></td><td class="desc">Share of what they paid that reached the bank by its due date.</td><td class="num">0.82</td></tr>
